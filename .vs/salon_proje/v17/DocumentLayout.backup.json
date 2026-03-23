@@ -1,0 +1,506 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\znsoy\\OneDrive\\Desktop\\salon_proje\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{BCA755F1-EED4-48D9-9903-1EF6753474F7}|salon_proje\\salon_proje.csproj|c:\\users\\znsoy\\onedrive\\desktop\\salon_proje\\salon_proje\\data\\databasehelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BCA755F1-EED4-48D9-9903-1EF6753474F7}|salon_proje\\salon_proje.csproj|solutionrelative:salon_proje\\data\\databasehelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BCA755F1-EED4-48D9-9903-1EF6753474F7}|salon_proje\\salon_proje.csproj|c:\\users\\znsoy\\onedrive\\desktop\\salon_proje\\salon_proje\\forms\\adminapplicationsform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BCA755F1-EED4-48D9-9903-1EF6753474F7}|salon_proje\\salon_proje.csproj|solutionrelative:salon_proje\\forms\\adminapplicationsform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BCA755F1-EED4-48D9-9903-1EF6753474F7}|salon_proje\\salon_proje.csproj|c:\\users\\znsoy\\onedrive\\desktop\\salon_proje\\salon_proje\\forms\\loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BCA755F1-EED4-48D9-9903-1EF6753474F7}|salon_proje\\salon_proje.csproj|solutionrelative:salon_proje\\forms\\loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BCA755F1-EED4-48D9-9903-1EF6753474F7}|salon_proje\\salon_proje.csproj|C:\\Users\\znsoy\\OneDrive\\Desktop\\salon_proje\\salon_proje\\forms\\loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{BCA755F1-EED4-48D9-9903-1EF6753474F7}|salon_proje\\salon_proje.csproj|solutionrelative:salon_proje\\forms\\loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BCA755F1-EED4-48D9-9903-1EF6753474F7}|salon_proje\\salon_proje.csproj|c:\\users\\znsoy\\onedrive\\desktop\\salon_proje\\salon_proje\\forms\\adduserform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BCA755F1-EED4-48D9-9903-1EF6753474F7}|salon_proje\\salon_proje.csproj|solutionrelative:salon_proje\\forms\\adduserform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BCA755F1-EED4-48D9-9903-1EF6753474F7}|salon_proje\\salon_proje.csproj|c:\\users\\znsoy\\onedrive\\desktop\\salon_proje\\salon_proje\\forms\\adminmeetingsform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BCA755F1-EED4-48D9-9903-1EF6753474F7}|salon_proje\\salon_proje.csproj|solutionrelative:salon_proje\\forms\\adminmeetingsform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BCA755F1-EED4-48D9-9903-1EF6753474F7}|salon_proje\\salon_proje.csproj|c:\\users\\znsoy\\onedrive\\desktop\\salon_proje\\salon_proje\\forms\\profileform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BCA755F1-EED4-48D9-9903-1EF6753474F7}|salon_proje\\salon_proje.csproj|solutionrelative:salon_proje\\forms\\profileform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BCA755F1-EED4-48D9-9903-1EF6753474F7}|salon_proje\\salon_proje.csproj|c:\\users\\znsoy\\onedrive\\desktop\\salon_proje\\salon_proje\\forms\\myapplicationsform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BCA755F1-EED4-48D9-9903-1EF6753474F7}|salon_proje\\salon_proje.csproj|solutionrelative:salon_proje\\forms\\myapplicationsform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BCA755F1-EED4-48D9-9903-1EF6753474F7}|salon_proje\\salon_proje.csproj|c:\\users\\znsoy\\onedrive\\desktop\\salon_proje\\salon_proje\\forms\\meetinglistform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BCA755F1-EED4-48D9-9903-1EF6753474F7}|salon_proje\\salon_proje.csproj|solutionrelative:salon_proje\\forms\\meetinglistform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BCA755F1-EED4-48D9-9903-1EF6753474F7}|salon_proje\\salon_proje.csproj|c:\\users\\znsoy\\onedrive\\desktop\\salon_proje\\salon_proje\\forms\\userdashboardform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BCA755F1-EED4-48D9-9903-1EF6753474F7}|salon_proje\\salon_proje.csproj|solutionrelative:salon_proje\\forms\\userdashboardform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BCA755F1-EED4-48D9-9903-1EF6753474F7}|salon_proje\\salon_proje.csproj|c:\\users\\znsoy\\onedrive\\desktop\\salon_proje\\salon_proje\\forms\\qrdisplayform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BCA755F1-EED4-48D9-9903-1EF6753474F7}|salon_proje\\salon_proje.csproj|solutionrelative:salon_proje\\forms\\qrdisplayform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BCA755F1-EED4-48D9-9903-1EF6753474F7}|salon_proje\\salon_proje.csproj|c:\\users\\znsoy\\onedrive\\desktop\\salon_proje\\salon_proje\\forms\\addmeetingform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BCA755F1-EED4-48D9-9903-1EF6753474F7}|salon_proje\\salon_proje.csproj|solutionrelative:salon_proje\\forms\\addmeetingform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BCA755F1-EED4-48D9-9903-1EF6753474F7}|salon_proje\\salon_proje.csproj|c:\\users\\znsoy\\onedrive\\desktop\\salon_proje\\salon_proje\\forms\\addeditsalonform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BCA755F1-EED4-48D9-9903-1EF6753474F7}|salon_proje\\salon_proje.csproj|solutionrelative:salon_proje\\forms\\addeditsalonform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BCA755F1-EED4-48D9-9903-1EF6753474F7}|salon_proje\\salon_proje.csproj|c:\\users\\znsoy\\onedrive\\desktop\\salon_proje\\salon_proje\\forms\\adminsalonsform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BCA755F1-EED4-48D9-9903-1EF6753474F7}|salon_proje\\salon_proje.csproj|solutionrelative:salon_proje\\forms\\adminsalonsform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BCA755F1-EED4-48D9-9903-1EF6753474F7}|salon_proje\\salon_proje.csproj|c:\\users\\znsoy\\onedrive\\desktop\\salon_proje\\salon_proje\\forms\\adminusersform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BCA755F1-EED4-48D9-9903-1EF6753474F7}|salon_proje\\salon_proje.csproj|solutionrelative:salon_proje\\forms\\adminusersform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BCA755F1-EED4-48D9-9903-1EF6753474F7}|salon_proje\\salon_proje.csproj|C:\\Users\\znsoy\\OneDrive\\Desktop\\salon_proje\\salon_proje\\forms\\adminusersform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{BCA755F1-EED4-48D9-9903-1EF6753474F7}|salon_proje\\salon_proje.csproj|solutionrelative:salon_proje\\forms\\adminusersform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BCA755F1-EED4-48D9-9903-1EF6753474F7}|salon_proje\\salon_proje.csproj|C:\\Users\\znsoy\\OneDrive\\Desktop\\salon_proje\\salon_proje\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{BCA755F1-EED4-48D9-9903-1EF6753474F7}|salon_proje\\salon_proje.csproj|solutionrelative:salon_proje\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BCA755F1-EED4-48D9-9903-1EF6753474F7}|salon_proje\\salon_proje.csproj|C:\\Users\\znsoy\\OneDrive\\Desktop\\salon_proje\\salon_proje\\forms\\adminsalonsform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{BCA755F1-EED4-48D9-9903-1EF6753474F7}|salon_proje\\salon_proje.csproj|solutionrelative:salon_proje\\forms\\adminsalonsform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BCA755F1-EED4-48D9-9903-1EF6753474F7}|salon_proje\\salon_proje.csproj|C:\\Users\\znsoy\\OneDrive\\Desktop\\salon_proje\\salon_proje\\forms\\adminmeetingsform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{BCA755F1-EED4-48D9-9903-1EF6753474F7}|salon_proje\\salon_proje.csproj|solutionrelative:salon_proje\\forms\\adminmeetingsform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BCA755F1-EED4-48D9-9903-1EF6753474F7}|salon_proje\\salon_proje.csproj|C:\\Users\\znsoy\\OneDrive\\Desktop\\salon_proje\\salon_proje\\forms\\admindashboardform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{BCA755F1-EED4-48D9-9903-1EF6753474F7}|salon_proje\\salon_proje.csproj|solutionrelative:salon_proje\\forms\\admindashboardform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BCA755F1-EED4-48D9-9903-1EF6753474F7}|salon_proje\\salon_proje.csproj|C:\\Users\\znsoy\\OneDrive\\Desktop\\salon_proje\\salon_proje\\forms\\adminapplicationsform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{BCA755F1-EED4-48D9-9903-1EF6753474F7}|salon_proje\\salon_proje.csproj|solutionrelative:salon_proje\\forms\\adminapplicationsform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BCA755F1-EED4-48D9-9903-1EF6753474F7}|salon_proje\\salon_proje.csproj|c:\\users\\znsoy\\onedrive\\desktop\\salon_proje\\salon_proje\\models\\enums.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BCA755F1-EED4-48D9-9903-1EF6753474F7}|salon_proje\\salon_proje.csproj|solutionrelative:salon_proje\\models\\enums.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BCA755F1-EED4-48D9-9903-1EF6753474F7}|salon_proje\\salon_proje.csproj|c:\\users\\znsoy\\onedrive\\desktop\\salon_proje\\salon_proje\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BCA755F1-EED4-48D9-9903-1EF6753474F7}|salon_proje\\salon_proje.csproj|solutionrelative:salon_proje\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BCA755F1-EED4-48D9-9903-1EF6753474F7}|salon_proje\\salon_proje.csproj|c:\\users\\znsoy\\onedrive\\desktop\\salon_proje\\salon_proje\\models\\salon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BCA755F1-EED4-48D9-9903-1EF6753474F7}|salon_proje\\salon_proje.csproj|solutionrelative:salon_proje\\models\\salon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BCA755F1-EED4-48D9-9903-1EF6753474F7}|salon_proje\\salon_proje.csproj|C:\\Users\\znsoy\\OneDrive\\Desktop\\salon_proje\\salon_proje\\forms\\qrscanform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{BCA755F1-EED4-48D9-9903-1EF6753474F7}|salon_proje\\salon_proje.csproj|solutionrelative:salon_proje\\forms\\qrscanform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BCA755F1-EED4-48D9-9903-1EF6753474F7}|salon_proje\\salon_proje.csproj|c:\\users\\znsoy\\onedrive\\desktop\\salon_proje\\salon_proje\\models\\meeting.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BCA755F1-EED4-48D9-9903-1EF6753474F7}|salon_proje\\salon_proje.csproj|solutionrelative:salon_proje\\models\\meeting.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 18,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:708775822:0:{bf84ea66-d821-4dba-b1b1-2777d8574775}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:84860278:0:{bf84ea66-d821-4dba-b1b1-2777d8574775}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:997636008:0:{bf84ea66-d821-4dba-b1b1-2777d8574775}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:3:0:{fabf9319-47eb-497e-b8f6-d9f73fba5f55}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1828497999:0:{bf84ea66-d821-4dba-b1b1-2777d8574775}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:5:0:{fabf9319-47eb-497e-b8f6-d9f73fba5f55}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:6:0:{fabf9319-47eb-497e-b8f6-d9f73fba5f55}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:7:0:{fabf9319-47eb-497e-b8f6-d9f73fba5f55}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:8:0:{fabf9319-47eb-497e-b8f6-d9f73fba5f55}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:9:0:{fabf9319-47eb-497e-b8f6-d9f73fba5f55}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:4:0:{fabf9319-47eb-497e-b8f6-d9f73fba5f55}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:190670748:0:{bf84ea66-d821-4dba-b1b1-2777d8574775}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:103280744:0:{bf84ea66-d821-4dba-b1b1-2777d8574775}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1752562758:0:{bf84ea66-d821-4dba-b1b1-2777d8574775}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1877301473:0:{bf84ea66-d821-4dba-b1b1-2777d8574775}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "DatabaseHelper.cs",
+              "DocumentMoniker": "C:\\Users\\znsoy\\OneDrive\\Desktop\\salon_proje\\salon_proje\\Data\\DatabaseHelper.cs",
+              "RelativeDocumentMoniker": "salon_proje\\Data\\DatabaseHelper.cs",
+              "ToolTip": "C:\\Users\\znsoy\\OneDrive\\Desktop\\salon_proje\\salon_proje\\Data\\DatabaseHelper.cs",
+              "RelativeToolTip": "salon_proje\\Data\\DatabaseHelper.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAYwFwAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-03T11:44:50.991Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AdminApplicationsForm.cs",
+              "DocumentMoniker": "C:\\Users\\znsoy\\OneDrive\\Desktop\\salon_proje\\salon_proje\\Forms\\AdminApplicationsForm.cs",
+              "RelativeDocumentMoniker": "salon_proje\\Forms\\AdminApplicationsForm.cs",
+              "ToolTip": "C:\\Users\\znsoy\\OneDrive\\Desktop\\salon_proje\\salon_proje\\Forms\\AdminApplicationsForm.cs",
+              "RelativeToolTip": "salon_proje\\Forms\\AdminApplicationsForm.cs",
+              "ViewState": "AgIAAEoAAAAAAAAAAAAgwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-03T11:44:27.527Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "LoginForm.cs",
+              "DocumentMoniker": "C:\\Users\\znsoy\\OneDrive\\Desktop\\salon_proje\\salon_proje\\Forms\\LoginForm.cs",
+              "RelativeDocumentMoniker": "salon_proje\\Forms\\LoginForm.cs",
+              "ToolTip": "C:\\Users\\znsoy\\OneDrive\\Desktop\\salon_proje\\salon_proje\\Forms\\LoginForm.cs",
+              "RelativeToolTip": "salon_proje\\Forms\\LoginForm.cs",
+              "ViewState": "AgIAAGkAAAAAAAAAAAAowAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-03T11:44:09.037Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "UserDashboardForm.cs",
+              "DocumentMoniker": "C:\\Users\\znsoy\\OneDrive\\Desktop\\salon_proje\\salon_proje\\Forms\\UserDashboardForm.cs",
+              "RelativeDocumentMoniker": "salon_proje\\Forms\\UserDashboardForm.cs",
+              "ToolTip": "C:\\Users\\znsoy\\OneDrive\\Desktop\\salon_proje\\salon_proje\\Forms\\UserDashboardForm.cs",
+              "RelativeToolTip": "salon_proje\\Forms\\UserDashboardForm.cs",
+              "ViewState": "AgIAAJcAAAAAAAAAAAAswLcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-03T11:35:11.733Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "QrDisplayForm.cs",
+              "DocumentMoniker": "C:\\Users\\znsoy\\OneDrive\\Desktop\\salon_proje\\salon_proje\\Forms\\QrDisplayForm.cs",
+              "RelativeDocumentMoniker": "salon_proje\\Forms\\QrDisplayForm.cs",
+              "ToolTip": "C:\\Users\\znsoy\\OneDrive\\Desktop\\salon_proje\\salon_proje\\Forms\\QrDisplayForm.cs",
+              "RelativeToolTip": "salon_proje\\Forms\\QrDisplayForm.cs",
+              "ViewState": "AgIAAJEAAAAAAAAAAAAswJ8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-03T11:34:39.33Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "AdminMeetingsForm.cs",
+              "DocumentMoniker": "C:\\Users\\znsoy\\OneDrive\\Desktop\\salon_proje\\salon_proje\\Forms\\AdminMeetingsForm.cs",
+              "RelativeDocumentMoniker": "salon_proje\\Forms\\AdminMeetingsForm.cs",
+              "ToolTip": "C:\\Users\\znsoy\\OneDrive\\Desktop\\salon_proje\\salon_proje\\Forms\\AdminMeetingsForm.cs",
+              "RelativeToolTip": "salon_proje\\Forms\\AdminMeetingsForm.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAKkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-03T11:33:39.151Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "MyApplicationsForm.cs",
+              "DocumentMoniker": "C:\\Users\\znsoy\\OneDrive\\Desktop\\salon_proje\\salon_proje\\Forms\\MyApplicationsForm.cs",
+              "RelativeDocumentMoniker": "salon_proje\\Forms\\MyApplicationsForm.cs",
+              "ToolTip": "C:\\Users\\znsoy\\OneDrive\\Desktop\\salon_proje\\salon_proje\\Forms\\MyApplicationsForm.cs",
+              "RelativeToolTip": "salon_proje\\Forms\\MyApplicationsForm.cs",
+              "ViewState": "AgIAAE8AAAAAAAAAAAAswG8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-03T11:36:14.398Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AddUserForm.cs",
+              "DocumentMoniker": "C:\\Users\\znsoy\\OneDrive\\Desktop\\salon_proje\\salon_proje\\Forms\\AddUserForm.cs",
+              "RelativeDocumentMoniker": "salon_proje\\Forms\\AddUserForm.cs",
+              "ToolTip": "C:\\Users\\znsoy\\OneDrive\\Desktop\\salon_proje\\salon_proje\\Forms\\AddUserForm.cs",
+              "RelativeToolTip": "salon_proje\\Forms\\AddUserForm.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAL4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-03T11:29:18.25Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "LoginForm.cs [Tasar\u0131m]",
+              "DocumentMoniker": "C:\\Users\\znsoy\\OneDrive\\Desktop\\salon_proje\\salon_proje\\Forms\\LoginForm.cs",
+              "RelativeDocumentMoniker": "salon_proje\\Forms\\LoginForm.cs",
+              "ToolTip": "C:\\Users\\znsoy\\source\\repos\\salon_proje\\salon_proje\\Forms\\LoginForm.cs [Tasar\u0131m]",
+              "RelativeToolTip": "..\\..\\..\\source\\repos\\salon_proje\\salon_proje\\Forms\\LoginForm.cs [Tasar\u0131m]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-03T11:05:14.789Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "MeetingListForm.cs",
+              "DocumentMoniker": "C:\\Users\\znsoy\\OneDrive\\Desktop\\salon_proje\\salon_proje\\Forms\\MeetingListForm.cs",
+              "RelativeDocumentMoniker": "salon_proje\\Forms\\MeetingListForm.cs",
+              "ToolTip": "C:\\Users\\znsoy\\OneDrive\\Desktop\\salon_proje\\salon_proje\\Forms\\MeetingListForm.cs",
+              "RelativeToolTip": "salon_proje\\Forms\\MeetingListForm.cs",
+              "ViewState": "AgIAALUAAAAAAAAAAAAswNUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-03T11:35:49.012Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ProfileForm.cs",
+              "DocumentMoniker": "C:\\Users\\znsoy\\OneDrive\\Desktop\\salon_proje\\salon_proje\\Forms\\ProfileForm.cs",
+              "RelativeDocumentMoniker": "salon_proje\\Forms\\ProfileForm.cs",
+              "ToolTip": "C:\\Users\\znsoy\\OneDrive\\Desktop\\salon_proje\\salon_proje\\Forms\\ProfileForm.cs",
+              "RelativeToolTip": "salon_proje\\Forms\\ProfileForm.cs",
+              "ViewState": "AgIAADMAAAAAAAAAAAAqwEIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-03T11:36:38.413Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "AddMeetingForm.cs",
+              "DocumentMoniker": "C:\\Users\\znsoy\\OneDrive\\Desktop\\salon_proje\\salon_proje\\Forms\\AddMeetingForm.cs",
+              "RelativeDocumentMoniker": "salon_proje\\Forms\\AddMeetingForm.cs",
+              "ToolTip": "C:\\Users\\znsoy\\OneDrive\\Desktop\\salon_proje\\salon_proje\\Forms\\AddMeetingForm.cs",
+              "RelativeToolTip": "salon_proje\\Forms\\AddMeetingForm.cs",
+              "ViewState": "AgIAAKkAAAAAAAAAAAAswMkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-03T11:34:08.472Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "AddEditSalonForm.cs",
+              "DocumentMoniker": "C:\\Users\\znsoy\\OneDrive\\Desktop\\salon_proje\\salon_proje\\Forms\\AddEditSalonForm.cs",
+              "RelativeDocumentMoniker": "salon_proje\\Forms\\AddEditSalonForm.cs",
+              "ToolTip": "C:\\Users\\znsoy\\OneDrive\\Desktop\\salon_proje\\salon_proje\\Forms\\AddEditSalonForm.cs",
+              "RelativeToolTip": "salon_proje\\Forms\\AddEditSalonForm.cs",
+              "ViewState": "AgIAAIAAAAAAAAAAAAAswIoAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-03T11:32:53.515Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "AdminSalonsForm.cs",
+              "DocumentMoniker": "C:\\Users\\znsoy\\OneDrive\\Desktop\\salon_proje\\salon_proje\\Forms\\AdminSalonsForm.cs",
+              "RelativeDocumentMoniker": "salon_proje\\Forms\\AdminSalonsForm.cs",
+              "ToolTip": "C:\\Users\\znsoy\\OneDrive\\Desktop\\salon_proje\\salon_proje\\Forms\\AdminSalonsForm.cs",
+              "RelativeToolTip": "salon_proje\\Forms\\AdminSalonsForm.cs",
+              "ViewState": "AgIAAI4AAAAAAAAAAAAswK4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-03T11:32:36.322Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "AdminUsersForm.cs",
+              "DocumentMoniker": "C:\\Users\\znsoy\\OneDrive\\Desktop\\salon_proje\\salon_proje\\Forms\\AdminUsersForm.cs",
+              "RelativeDocumentMoniker": "salon_proje\\Forms\\AdminUsersForm.cs",
+              "ToolTip": "C:\\Users\\znsoy\\OneDrive\\Desktop\\salon_proje\\salon_proje\\Forms\\AdminUsersForm.cs",
+              "RelativeToolTip": "salon_proje\\Forms\\AdminUsersForm.cs",
+              "ViewState": "AgIAAIoAAAAAAAAAAAAowLIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-03T11:28:25.277Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "AdminUsersForm.cs [Tasar\u0131m]",
+              "DocumentMoniker": "C:\\Users\\znsoy\\OneDrive\\Desktop\\salon_proje\\salon_proje\\Forms\\AdminUsersForm.cs",
+              "RelativeDocumentMoniker": "salon_proje\\Forms\\AdminUsersForm.cs",
+              "ToolTip": "C:\\Users\\znsoy\\source\\repos\\salon_proje\\salon_proje\\Forms\\AdminUsersForm.cs [Tasar\u0131m]",
+              "RelativeToolTip": "..\\..\\..\\source\\repos\\salon_proje\\salon_proje\\Forms\\AdminUsersForm.cs [Tasar\u0131m]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-03T11:28:20.67Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "AdminSalonsForm.cs [Tasar\u0131m]",
+              "DocumentMoniker": "C:\\Users\\znsoy\\OneDrive\\Desktop\\salon_proje\\salon_proje\\Forms\\AdminSalonsForm.cs",
+              "RelativeDocumentMoniker": "salon_proje\\Forms\\AdminSalonsForm.cs",
+              "ToolTip": "C:\\Users\\znsoy\\source\\repos\\salon_proje\\salon_proje\\Forms\\AdminSalonsForm.cs [Tasar\u0131m]",
+              "RelativeToolTip": "..\\..\\..\\source\\repos\\salon_proje\\salon_proje\\Forms\\AdminSalonsForm.cs [Tasar\u0131m]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-03T11:05:13.309Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "AdminMeetingsForm.cs [Tasar\u0131m]",
+              "DocumentMoniker": "C:\\Users\\znsoy\\OneDrive\\Desktop\\salon_proje\\salon_proje\\Forms\\AdminMeetingsForm.cs",
+              "RelativeDocumentMoniker": "salon_proje\\Forms\\AdminMeetingsForm.cs",
+              "ToolTip": "C:\\Users\\znsoy\\source\\repos\\salon_proje\\salon_proje\\Forms\\AdminMeetingsForm.cs [Tasar\u0131m]",
+              "RelativeToolTip": "..\\..\\..\\source\\repos\\salon_proje\\salon_proje\\Forms\\AdminMeetingsForm.cs [Tasar\u0131m]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-03T11:05:11.44Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Form1.cs [Tasar\u0131m]",
+              "DocumentMoniker": "C:\\Users\\znsoy\\OneDrive\\Desktop\\salon_proje\\salon_proje\\Form1.cs",
+              "RelativeDocumentMoniker": "salon_proje\\Form1.cs",
+              "ToolTip": "C:\\Users\\znsoy\\source\\repos\\salon_proje\\salon_proje\\Form1.cs [Tasar\u0131m]",
+              "RelativeToolTip": "..\\..\\..\\source\\repos\\salon_proje\\salon_proje\\Form1.cs [Tasar\u0131m]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-03T08:37:30.334Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "AdminApplicationsForm.cs [Tasar\u0131m]",
+              "DocumentMoniker": "C:\\Users\\znsoy\\OneDrive\\Desktop\\salon_proje\\salon_proje\\Forms\\AdminApplicationsForm.cs",
+              "RelativeDocumentMoniker": "salon_proje\\Forms\\AdminApplicationsForm.cs",
+              "ToolTip": "C:\\Users\\znsoy\\source\\repos\\salon_proje\\salon_proje\\Forms\\AdminApplicationsForm.cs [Tasar\u0131m]",
+              "RelativeToolTip": "..\\..\\..\\source\\repos\\salon_proje\\salon_proje\\Forms\\AdminApplicationsForm.cs [Tasar\u0131m]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-03T11:05:07.726Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "QrScanForm.cs [Tasar\u0131m]",
+              "DocumentMoniker": "C:\\Users\\znsoy\\OneDrive\\Desktop\\salon_proje\\salon_proje\\Forms\\QrScanForm.cs",
+              "RelativeDocumentMoniker": "salon_proje\\Forms\\QrScanForm.cs",
+              "ToolTip": "C:\\Users\\znsoy\\source\\repos\\salon_proje\\salon_proje\\Forms\\QrScanForm.cs [Tasar\u0131m]",
+              "RelativeToolTip": "..\\..\\..\\source\\repos\\salon_proje\\salon_proje\\Forms\\QrScanForm.cs [Tasar\u0131m]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-03T10:49:47.407Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "AdminDashboardForm.cs [Tasar\u0131m]",
+              "DocumentMoniker": "C:\\Users\\znsoy\\OneDrive\\Desktop\\salon_proje\\salon_proje\\Forms\\AdminDashboardForm.cs",
+              "RelativeDocumentMoniker": "salon_proje\\Forms\\AdminDashboardForm.cs",
+              "ToolTip": "C:\\Users\\znsoy\\source\\repos\\salon_proje\\salon_proje\\Forms\\AdminDashboardForm.cs [Tasar\u0131m]",
+              "RelativeToolTip": "..\\..\\..\\source\\repos\\salon_proje\\salon_proje\\Forms\\AdminDashboardForm.cs [Tasar\u0131m]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-03T10:46:25.538Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "Meeting.cs",
+              "DocumentMoniker": "C:\\Users\\znsoy\\OneDrive\\Desktop\\salon_proje\\salon_proje\\Models\\Meeting.cs",
+              "RelativeDocumentMoniker": "salon_proje\\Models\\Meeting.cs",
+              "ToolTip": "C:\\Users\\znsoy\\OneDrive\\Desktop\\salon_proje\\salon_proje\\Models\\Meeting.cs",
+              "RelativeToolTip": "salon_proje\\Models\\Meeting.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-03T08:46:47.784Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "Salon.cs",
+              "DocumentMoniker": "C:\\Users\\znsoy\\OneDrive\\Desktop\\salon_proje\\salon_proje\\Models\\Salon.cs",
+              "RelativeDocumentMoniker": "salon_proje\\Models\\Salon.cs",
+              "ToolTip": "C:\\Users\\znsoy\\OneDrive\\Desktop\\salon_proje\\salon_proje\\Models\\Salon.cs",
+              "RelativeToolTip": "salon_proje\\Models\\Salon.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-03T08:46:25.099Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\znsoy\\OneDrive\\Desktop\\salon_proje\\salon_proje\\Models\\User.cs",
+              "RelativeDocumentMoniker": "salon_proje\\Models\\User.cs",
+              "ToolTip": "C:\\Users\\znsoy\\OneDrive\\Desktop\\salon_proje\\salon_proje\\Models\\User.cs",
+              "RelativeToolTip": "salon_proje\\Models\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-03T08:46:03.16Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Enums.cs",
+              "DocumentMoniker": "C:\\Users\\znsoy\\OneDrive\\Desktop\\salon_proje\\salon_proje\\Models\\Enums.cs",
+              "RelativeDocumentMoniker": "salon_proje\\Models\\Enums.cs",
+              "ToolTip": "C:\\Users\\znsoy\\OneDrive\\Desktop\\salon_proje\\salon_proje\\Models\\Enums.cs",
+              "RelativeToolTip": "salon_proje\\Models\\Enums.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-03T08:45:31.155Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
